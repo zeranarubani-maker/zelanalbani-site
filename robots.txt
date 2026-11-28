@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# ZEE — Instruments of Motion
+# Static portfolio. No tracking, no cookies, no third-party requests at runtime.
